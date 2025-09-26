@@ -1,0 +1,6 @@
+ollama
+streamlit
+streamlit-pdf
+markdown
+pypdf2
+textstat
